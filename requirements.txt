@@ -1,0 +1,22 @@
+# ---- Core Computer Vision & AI ----
+opencv-python==4.8.1.78
+numpy==1.26.2
+torch==2.1.1
+torchvision==0.16.1
+scikit-learn==1.3.2
+
+# ---- Data Analytics & Visualizations ----
+matplotlib==3.8.2
+pandas==2.1.3
+
+# ---- Medical Cryptography & Edge Security ----
+cryptography==41.0.7
+pyjwt==2.8.0
+
+# ---- Document & Report Generation ----
+fpdf2==2.7.6
+qrcode==7.4.2
+
+# ---- Environment & System Utilities ----
+python-dotenv==1.0.0
+psutil==5.9.6

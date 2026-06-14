@@ -1,0 +1,26 @@
+# ---- Môi trường ảo và cấu hình hệ thống ----
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# ---- Tệp tin Cơ sở dữ liệu Cục bộ ----
+data/*.db
+data/dental_vision.db
+
+# ---- Ảnh chụp y khoa và Báo cáo PDF chuyên sâu ----
+data/processed/
+data/reports/
+*.png
+*.jpg
+*.jpeg
+!AI_Dental_Vision_Advanced.png
+!System_Architecture_Diagram.png
+!biological_tooth_regeneration.png
+
+# ---- Bộ nhớ đệm Python Cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
